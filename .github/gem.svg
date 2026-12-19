@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
-  <title>vanken</title>
-  <path fill="#a6213e" d="M22 4h36l19 23-6 33-31 18L9 60 3 27Z"/>
-  <path fill="#d83b7f" d="M3 27 22 4h36l19 23-37-12Z"/>
-  <path fill="#7b181c" d="M9 60 3 27l15 28 22 23Z"/>
-  <path fill="#d12961" d="m71 60 6-33-15 28-22 23Z"/>
-  <path d="M21 31h24l-5-5 M59 49H35l5 5 M21 40h38" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" stroke-linecap="round" stroke-linejoin="round">
+  <title>vanken — A packet inspector and its filter</title>
+  <rect fill="#245777" x="6" y="12" width="88" height="66" rx="9"/>
+  <rect fill="#78E4DB" x="14" y="23" width="55" height="6" rx="2"/>
+  <rect fill="#FBA55F" x="14" y="35" width="69" height="6" rx="2"/>
+  <rect fill="#75C2DF" x="14" y="47" width="39" height="6" rx="2"/>
+  <rect fill="#78E4DB" x="14" y="59" width="22" height="6" rx="2"/>
+  <path fill="#00AD94" d="M37 47H96L74 72V83L59 94V72Z"/>
+  <path stroke="#C5FBD7" stroke-width="3" fill="none" d="M49 53H85"/>
 </svg>
